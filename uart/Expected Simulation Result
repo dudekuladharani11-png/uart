@@ -1,0 +1,8 @@
+| Time                | Signal     | Value                              |
+| ------------------- | ---------- | ---------------------------------- |
+| 0 ns                | Reset      | Active                             |
+| 20 ns               | Reset      | Released                           |
+| 40 ns               | `tx_start` | HIGH                               |
+| During transmission | `tx`       | Start bit → 8 data bits → Stop bit |
+| End of frame        | `rx_done`  | HIGH                               |
+| End of frame        | `rx_data`  | `10100101` (`0xA5`)                |
